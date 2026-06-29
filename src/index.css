@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 10% 18%, rgba(255, 255, 255, 0.4), transparent 35%),
+    radial-gradient(circle at 90% 10%, rgba(255, 212, 189, 0.32), transparent 28%),
+    linear-gradient(180deg, #ffd460 0%, #fda15f 54%, #f77f6a 100%);
+  color: #1c3148;
+}
